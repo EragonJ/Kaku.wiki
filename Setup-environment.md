@@ -2,7 +2,7 @@ Because we use npm to maintain our third party libraries, you have to make sure 
 
 1. Use `node 5.1.1 (npm 2.15.6)`
 2. `npm i`
-3. `npm i electron-prebuilt@0.36.0 -g` - Install **electron** command
+3. If you notice an error coming up related to `youtube-dl`, please try `npm i` again. (This is the way to fix for now, I'll find time to check this later)
 
 **IMPORTANT NOTE :** If you are going to build Kaku for **Windows** build, you need to use the following command instead because some dependent modules need the flag to do some platform specific things.
 
