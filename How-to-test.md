@@ -6,4 +6,4 @@ npm test
 
 # Linter
 
-... to be continues
+... to be continued
