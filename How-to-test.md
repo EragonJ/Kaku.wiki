@@ -1,11 +1,9 @@
-For unit tests :
+# Unit tests
 
 ```bash
 npm test
 ```
 
-For linter :
+# Linter
 
-```bash
-gulp linter:all
-```
+... to be continues
