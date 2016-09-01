@@ -21,7 +21,7 @@ npm run compile:env
 ## Compile everything
 
 ```bash
-npm run compile
+npm run compile # for development
 ```
 
 or 
