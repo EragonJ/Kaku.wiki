@@ -2,6 +2,16 @@
 
 Welcome to the Kaku wiki ! Please check right sidebar for any information that you want to know !
 
+# Table of contents
+
+- [Setup environment](#setup-environment)
+- [Prerequisites before compiling](#prerequisites-before-compiling)
+- [Compile](#compile)
+- [Develop](#develop)
+- [Test](#test)
+- [Build](#build)
+- [Translation](#translation)
+
 # Setup environment
 
 Because we use `npm` to maintain our third party libraries, you have to make sure before doing anything, these needed stuffs are all installed already.
