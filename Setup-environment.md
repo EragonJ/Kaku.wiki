@@ -10,7 +10,7 @@ Because we use npm to maintain our third party libraries, you have to make sure 
 NODE_PLATFORM=windows npm i
 ```
 
-## Prerequistiques
+## Prerequisites
 
 **This is IMPORTANT, please read this**
 
