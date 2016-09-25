@@ -126,7 +126,7 @@ npm run build:development # development build
 npm run build:mac
 ```
 
-## Build linux
+## Build GNU/Linux
 
 ```bash
 npm run build:linux
