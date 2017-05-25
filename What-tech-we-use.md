@@ -1,4 +1,8 @@
-## Still In Use
+## Dependencies status
+
+[![Dependency Status](https://david-dm.org/EragonJ/kaku.svg)](https://david-dm.org/EragonJ/kaku) [![devDependency Status](https://david-dm.org/EragonJ/kaku/dev-status.svg)](https://david-dm.org/EragonJ/kaku#info=devDependencies) 
+
+## Still in use
 
 + [Kaku-Core](https://github.com/EragonJ/Kaku-core) - This repo keeps all shared scripts that will be used in different clients
 + [Gulp](http://gulpjs.com/) - To build up our environment
