@@ -16,15 +16,8 @@ Welcome to the Kaku wiki ! Please check right sidebar for any information that y
 
 Because we use `npm` to maintain our third party libraries, you have to make sure before doing anything, these needed stuffs are all installed already.
 
-1. Use `node 5.1.1 (npm 2.15.6)`
+1. Use `node 6.0.0 (npm 3.8.6)`
 2. `npm i`
-3. If you notice an error coming up related to `youtube-dl`, please try `npm i` again. (This is the way to fix for now, I'll find time to check this later)
-
-**IMPORTANT NOTE :** If you are going to build Kaku for **Windows** build, you need to use the following command instead because some dependent modules need the flag to do some platform specific things.
-
-```bash
-NODE_PLATFORM=windows npm i
-```
 
 # Prerequisites before compiling
 
