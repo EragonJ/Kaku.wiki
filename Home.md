@@ -16,7 +16,7 @@ Welcome to the Kaku wiki ! Please check right sidebar for any information that y
 
 Because we use `npm` to maintain our third party libraries, you have to make sure before doing anything, these needed stuffs are all installed already.
 
-1. Use `node 6.0.0 (npm 3.8.6)`
+1. Use `node 6.10.3 (npm 5.0.4)`
 2. `npm i`
 
 # Prerequisites before compiling
