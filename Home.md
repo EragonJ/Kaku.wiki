@@ -21,7 +21,7 @@ Because we use `npm` to maintain our third party libraries, you have to make sur
 
 # Prerequisites before compiling
 
-**This is IMPORTANT, please read this**
+**!!!!!!THIS IS IMPORTANT, PLEASE READ THIS!!!!!!**
 
 Please take a look at `config/`, you will notice there are some files named like `api_config.*.json`, remember to update them with correct config and rename them to `api_config.production.json`, then everything should work as perfect !
 
